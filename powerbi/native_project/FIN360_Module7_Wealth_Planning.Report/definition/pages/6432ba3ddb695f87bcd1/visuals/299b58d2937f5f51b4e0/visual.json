@@ -1,0 +1,95 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "299b58d2937f5f51b4e0",
+  "position": {
+    "x": 640.0,
+    "y": 465,
+    "z": 10000,
+    "width": 608.0,
+    "height": 235,
+    "tabOrder": 10000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "allocation"
+                    }
+                  },
+                  "Property": "asset"
+                }
+              },
+              "queryRef": "allocation.asset",
+              "nativeQueryRef": "asset"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "allocation"
+                    }
+                  },
+                  "Property": "target_weight"
+                }
+              },
+              "queryRef": "allocation.target_weight",
+              "nativeQueryRef": "target_weight"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "allocation"
+                    }
+                  },
+                  "Property": "assumed_return"
+                }
+              },
+              "queryRef": "allocation.assumed_return",
+              "nativeQueryRef": "assumed_return"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Model weights and return assumptions'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

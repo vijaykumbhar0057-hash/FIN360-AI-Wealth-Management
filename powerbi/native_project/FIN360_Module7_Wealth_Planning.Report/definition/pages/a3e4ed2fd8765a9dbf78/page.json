@@ -1,0 +1,8 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/page/2.0.0/schema.json",
+  "name": "a3e4ed2fd8765a9dbf78",
+  "displayName": "01 | Household cash flow and readiness",
+  "displayOption": "FitToPage",
+  "width": 1280,
+  "height": 720
+}

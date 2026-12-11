@@ -1,0 +1,15 @@
+SELECT * FROM summary;
+SELECT * FROM risk_profile;
+SELECT * FROM seasonality;
+SELECT * FROM goals;
+SELECT * FROM retirement;
+SELECT * FROM retirement_drawdown ORDER BY year;
+SELECT * FROM swp WHERE shortfall>0;
+SELECT * FROM stp ORDER BY month_no;
+SELECT * FROM rebalance;
+SELECT fund,plan,years,fund_return,benchmark_return,tracking_difference,ter FROM funds ORDER BY fund,years;
+SELECT * FROM published_sip;
+SELECT * FROM tax_cases;
+SELECT * FROM insurance;
+SELECT * FROM simulation;
+SELECT status,COUNT(*) AS checks FROM validation GROUP BY status;

@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "96d34e91391c50d9b147",
+  "position": {
+    "x": 20.0,
+    "y": 125,
+    "z": 13000,
+    "width": 1228.0,
+    "height": 325,
+    "tabOrder": 13000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "goals"
+                    }
+                  },
+                  "Property": "goal"
+                }
+              },
+              "queryRef": "goals.goal",
+              "nativeQueryRef": "goal"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "goals"
+                    }
+                  },
+                  "Property": "M7 Goal cost"
+                }
+              },
+              "queryRef": "goals.M7 Goal cost",
+              "nativeQueryRef": "M7 Goal cost"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "goals"
+                    }
+                  },
+                  "Property": "M7 Goal projection"
+                }
+              },
+              "queryRef": "goals.M7 Goal projection",
+              "nativeQueryRef": "M7 Goal projection"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "goals"
+                  }
+                },
+                "Property": "goal"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Goal target and projected value | INR'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

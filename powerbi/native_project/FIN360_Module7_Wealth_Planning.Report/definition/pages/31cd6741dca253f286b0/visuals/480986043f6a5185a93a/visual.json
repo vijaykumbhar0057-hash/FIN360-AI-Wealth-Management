@@ -1,0 +1,151 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "480986043f6a5185a93a",
+  "position": {
+    "x": 20.0,
+    "y": 465,
+    "z": 14000,
+    "width": 1228.0,
+    "height": 235,
+    "tabOrder": 14000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "goals"
+                    }
+                  },
+                  "Property": "goal"
+                }
+              },
+              "queryRef": "goals.goal",
+              "nativeQueryRef": "goal"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "goals"
+                    }
+                  },
+                  "Property": "years"
+                }
+              },
+              "queryRef": "goals.years",
+              "nativeQueryRef": "years"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "goals"
+                    }
+                  },
+                  "Property": "future_cost"
+                }
+              },
+              "queryRef": "goals.future_cost",
+              "nativeQueryRef": "future_cost"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "goals"
+                    }
+                  },
+                  "Property": "projected"
+                }
+              },
+              "queryRef": "goals.projected",
+              "nativeQueryRef": "projected"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "goals"
+                    }
+                  },
+                  "Property": "required_sip"
+                }
+              },
+              "queryRef": "goals.required_sip",
+              "nativeQueryRef": "required_sip"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "goals"
+                    }
+                  },
+                  "Property": "gap"
+                }
+              },
+              "queryRef": "goals.gap",
+              "nativeQueryRef": "gap"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "goals"
+                    }
+                  },
+                  "Property": "funded_ratio"
+                }
+              },
+              "queryRef": "goals.funded_ratio",
+              "nativeQueryRef": "funded_ratio"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Distinct goal assets; INR'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

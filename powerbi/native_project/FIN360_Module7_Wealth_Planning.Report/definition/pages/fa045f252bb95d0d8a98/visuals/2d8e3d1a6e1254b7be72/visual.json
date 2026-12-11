@@ -1,0 +1,123 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "2d8e3d1a6e1254b7be72",
+  "position": {
+    "x": 20.0,
+    "y": 352,
+    "z": 25000,
+    "width": 608.0,
+    "height": 348,
+    "tabOrder": 25000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "swp"
+                    }
+                  },
+                  "Property": "month_no"
+                }
+              },
+              "queryRef": "swp.month_no",
+              "nativeQueryRef": "month_no"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "swp"
+                    }
+                  },
+                  "Property": "requested"
+                }
+              },
+              "queryRef": "swp.requested",
+              "nativeQueryRef": "requested"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "swp"
+                    }
+                  },
+                  "Property": "paid"
+                }
+              },
+              "queryRef": "swp.paid",
+              "nativeQueryRef": "paid"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "swp"
+                    }
+                  },
+                  "Property": "closing"
+                }
+              },
+              "queryRef": "swp.closing",
+              "nativeQueryRef": "closing"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "swp"
+                    }
+                  },
+                  "Property": "shortfall"
+                }
+              },
+              "queryRef": "swp.shortfall",
+              "nativeQueryRef": "shortfall"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'SWP cash flow'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

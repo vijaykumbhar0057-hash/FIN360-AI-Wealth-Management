@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "d253ba6dfdad50c1bab7",
+  "position": {
+    "x": 640.0,
+    "y": 12,
+    "z": 21000,
+    "width": 608.0,
+    "height": 325,
+    "tabOrder": 21000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "published_sip"
+                    }
+                  },
+                  "Property": "years"
+                }
+              },
+              "queryRef": "published_sip.years",
+              "nativeQueryRef": "years"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "published_sip"
+                    }
+                  },
+                  "Property": "M7 Published fund SIP"
+                }
+              },
+              "queryRef": "published_sip.M7 Published fund SIP",
+              "nativeQueryRef": "M7 Published fund SIP"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "published_sip"
+                    }
+                  },
+                  "Property": "M7 Published benchmark SIP"
+                }
+              },
+              "queryRef": "published_sip.M7 Published benchmark SIP",
+              "nativeQueryRef": "M7 Published benchmark SIP"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "published_sip"
+                  }
+                },
+                "Property": "years"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Published UTI SIP values | INR'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

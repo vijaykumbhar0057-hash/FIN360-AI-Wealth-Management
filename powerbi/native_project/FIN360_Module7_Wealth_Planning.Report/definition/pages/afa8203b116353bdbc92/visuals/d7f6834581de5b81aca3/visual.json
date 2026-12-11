@@ -1,0 +1,137 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "d7f6834581de5b81aca3",
+  "position": {
+    "x": 20.0,
+    "y": 465,
+    "z": 19000,
+    "width": 1228.0,
+    "height": 235,
+    "tabOrder": 19000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "retirement_drawdown"
+                    }
+                  },
+                  "Property": "year"
+                }
+              },
+              "queryRef": "retirement_drawdown.year",
+              "nativeQueryRef": "year"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "retirement_drawdown"
+                    }
+                  },
+                  "Property": "age"
+                }
+              },
+              "queryRef": "retirement_drawdown.age",
+              "nativeQueryRef": "age"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "retirement_drawdown"
+                    }
+                  },
+                  "Property": "requested"
+                }
+              },
+              "queryRef": "retirement_drawdown.requested",
+              "nativeQueryRef": "requested"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "retirement_drawdown"
+                    }
+                  },
+                  "Property": "paid"
+                }
+              },
+              "queryRef": "retirement_drawdown.paid",
+              "nativeQueryRef": "paid"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "retirement_drawdown"
+                    }
+                  },
+                  "Property": "closing"
+                }
+              },
+              "queryRef": "retirement_drawdown.closing",
+              "nativeQueryRef": "closing"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "retirement_drawdown"
+                    }
+                  },
+                  "Property": "shortfall"
+                }
+              },
+              "queryRef": "retirement_drawdown.shortfall",
+              "nativeQueryRef": "shortfall"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Annual end-of-year withdrawals from target corpus'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

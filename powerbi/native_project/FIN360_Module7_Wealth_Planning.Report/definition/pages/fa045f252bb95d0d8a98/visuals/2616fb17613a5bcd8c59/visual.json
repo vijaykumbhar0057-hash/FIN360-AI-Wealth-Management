@@ -1,0 +1,123 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "2616fb17613a5bcd8c59",
+  "position": {
+    "x": 640.0,
+    "y": 352,
+    "z": 26000,
+    "width": 608.0,
+    "height": 348,
+    "tabOrder": 26000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "stp"
+                    }
+                  },
+                  "Property": "month_no"
+                }
+              },
+              "queryRef": "stp.month_no",
+              "nativeQueryRef": "month_no"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "stp"
+                    }
+                  },
+                  "Property": "transfer"
+                }
+              },
+              "queryRef": "stp.transfer",
+              "nativeQueryRef": "transfer"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "stp"
+                    }
+                  },
+                  "Property": "source_close"
+                }
+              },
+              "queryRef": "stp.source_close",
+              "nativeQueryRef": "source_close"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "stp"
+                    }
+                  },
+                  "Property": "destination_close"
+                }
+              },
+              "queryRef": "stp.destination_close",
+              "nativeQueryRef": "destination_close"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "stp"
+                    }
+                  },
+                  "Property": "total"
+                }
+              },
+              "queryRef": "stp.total",
+              "nativeQueryRef": "total"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'STP cash flow'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

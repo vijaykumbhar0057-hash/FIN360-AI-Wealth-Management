@@ -1,0 +1,123 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "624427815b705c12a961",
+  "position": {
+    "x": 20.0,
+    "y": 465,
+    "z": 35000,
+    "width": 608.0,
+    "height": 235,
+    "tabOrder": 35000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "tax_cases"
+                    }
+                  },
+                  "Property": "scenario"
+                }
+              },
+              "queryRef": "tax_cases.scenario",
+              "nativeQueryRef": "scenario"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "tax_cases"
+                    }
+                  },
+                  "Property": "short_gain"
+                }
+              },
+              "queryRef": "tax_cases.short_gain",
+              "nativeQueryRef": "short_gain"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "tax_cases"
+                    }
+                  },
+                  "Property": "long_gain"
+                }
+              },
+              "queryRef": "tax_cases.long_gain",
+              "nativeQueryRef": "long_gain"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "tax_cases"
+                    }
+                  },
+                  "Property": "tax"
+                }
+              },
+              "queryRef": "tax_cases.tax",
+              "nativeQueryRef": "tax"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "tax_cases"
+                    }
+                  },
+                  "Property": "net_gain"
+                }
+              },
+              "queryRef": "tax_cases.net_gain",
+              "nativeQueryRef": "net_gain"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Simplified gain-only tax examples'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

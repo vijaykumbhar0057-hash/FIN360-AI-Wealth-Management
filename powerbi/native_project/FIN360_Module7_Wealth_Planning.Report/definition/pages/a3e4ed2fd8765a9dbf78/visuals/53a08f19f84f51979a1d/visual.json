@@ -1,0 +1,109 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "53a08f19f84f51979a1d",
+  "position": {
+    "x": 20.0,
+    "y": 465,
+    "z": 5000,
+    "width": 1228.0,
+    "height": 235,
+    "tabOrder": 5000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "seasonality"
+                    }
+                  },
+                  "Property": "scenario"
+                }
+              },
+              "queryRef": "seasonality.scenario",
+              "nativeQueryRef": "scenario"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "seasonality"
+                    }
+                  },
+                  "Property": "monthly_income"
+                }
+              },
+              "queryRef": "seasonality.monthly_income",
+              "nativeQueryRef": "monthly_income"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "seasonality"
+                    }
+                  },
+                  "Property": "surplus"
+                }
+              },
+              "queryRef": "seasonality.surplus",
+              "nativeQueryRef": "surplus"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "seasonality"
+                    }
+                  },
+                  "Property": "after_sip"
+                }
+              },
+              "queryRef": "seasonality.after_sip",
+              "nativeQueryRef": "after_sip"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Seasonal income stress | hypothetical'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

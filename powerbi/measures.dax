@@ -1,0 +1,71 @@
+M7 Cash flow amount = SELECTEDVALUE('cashflow'[amount])
+
+M7 Target allocation = SELECTEDVALUE('allocation'[target_weight])
+
+M7 Goal cost = SELECTEDVALUE('goals'[future_cost])
+
+M7 Goal projection = SELECTEDVALUE('goals'[projected])
+
+M7 Corpus path = SELECTEDVALUE('retirement_path'[closing])
+
+M7 Cumulative contributions = SELECTEDVALUE('retirement_path'[contributions])
+
+M7 SIP terminal = SELECTEDVALUE('sip_scenarios'[terminal])
+
+M7 SIP capital = SELECTEDVALUE('sip_scenarios'[contribution])
+
+M7 SWP balance = SELECTEDVALUE('swp'[closing])
+
+M7 STP source = SELECTEDVALUE('stp'[source_close])
+
+M7 STP destination = SELECTEDVALUE('stp'[destination_close])
+
+M7 Historical wealth = SELECTEDVALUE('market'[wealth])
+
+M7 Before rebalance = SELECTEDVALUE('rebalance'[before])
+
+M7 After rebalance = SELECTEDVALUE('rebalance'[after])
+
+M7 Published fund SIP = SELECTEDVALUE('published_sip'[fund_value_inr])
+
+M7 Published benchmark SIP = SELECTEDVALUE('published_sip'[benchmark_value_inr])
+
+M7 Illustrative tax = SELECTEDVALUE('tax_cases'[tax])
+
+M7 Net gain = SELECTEDVALUE('tax_cases'[net_gain])
+
+M7 Paths per scenario = MAX('simulation'[paths])
+
+M7 Simulated success = SELECTEDVALUE('simulation'[success_rate])
+
+M7 Monthly surplus = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "monthly_surplus")
+
+M7 Reserve gap = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "emergency_gap")
+
+M7 SIP shortfall = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "required_sip_shortfall")
+
+M7 Risk score = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "risk_score")
+
+M7 Equity weight = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "equity_weight")
+
+M7 Required SIP total = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "total_required_sips")
+
+M7 Planned SIP total = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "planned_sips")
+
+M7 Retirement target = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "retirement_target")
+
+M7 Retirement projection = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "retirement_projection")
+
+M7 Retirement SIP = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "retirement_required_sip")
+
+M7 Historical CAGR = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "historical_cagr")
+
+M7 Historical volatility = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "historical_volatility")
+
+M7 Life cover gap = CALCULATE(MAX('summary'[value]), 'summary'[metric] = "life_cover_gap")
+
+M7 Checks = COUNTROWS('validation')
+
+M7 Passed checks = CALCULATE(COUNTROWS('validation'), 'validation'[status] = "PASS")
+
+M7 Failed checks = [M7 Checks] - [M7 Passed checks]

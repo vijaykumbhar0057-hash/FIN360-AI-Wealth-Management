@@ -1,0 +1,137 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "cee1fd18377150c5846a",
+  "position": {
+    "x": 20.0,
+    "y": 352,
+    "z": 22000,
+    "width": 1228.0,
+    "height": 348,
+    "tabOrder": 22000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "published_sip"
+                    }
+                  },
+                  "Property": "years"
+                }
+              },
+              "queryRef": "published_sip.years",
+              "nativeQueryRef": "years"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "published_sip"
+                    }
+                  },
+                  "Property": "investment_inr"
+                }
+              },
+              "queryRef": "published_sip.investment_inr",
+              "nativeQueryRef": "investment_inr"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "published_sip"
+                    }
+                  },
+                  "Property": "fund_value_inr"
+                }
+              },
+              "queryRef": "published_sip.fund_value_inr",
+              "nativeQueryRef": "fund_value_inr"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "published_sip"
+                    }
+                  },
+                  "Property": "benchmark_value_inr"
+                }
+              },
+              "queryRef": "published_sip.benchmark_value_inr",
+              "nativeQueryRef": "benchmark_value_inr"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "published_sip"
+                    }
+                  },
+                  "Property": "fund_yield"
+                }
+              },
+              "queryRef": "published_sip.fund_yield",
+              "nativeQueryRef": "fund_yield"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "published_sip"
+                    }
+                  },
+                  "Property": "benchmark_yield"
+                }
+              },
+              "queryRef": "published_sip.benchmark_yield",
+              "nativeQueryRef": "benchmark_yield"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Published SIP study as of 31 July 2026'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

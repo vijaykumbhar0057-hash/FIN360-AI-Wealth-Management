@@ -1,0 +1,109 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "feb50a29eda05c8fb44b",
+  "position": {
+    "x": 640.0,
+    "y": 465,
+    "z": 36000,
+    "width": 608.0,
+    "height": 235,
+    "tabOrder": 36000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "insurance"
+                    }
+                  },
+                  "Property": "support_pv"
+                }
+              },
+              "queryRef": "insurance.support_pv",
+              "nativeQueryRef": "support_pv"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "insurance"
+                    }
+                  },
+                  "Property": "gross_need"
+                }
+              },
+              "queryRef": "insurance.gross_need",
+              "nativeQueryRef": "gross_need"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "insurance"
+                    }
+                  },
+                  "Property": "existing_cover"
+                }
+              },
+              "queryRef": "insurance.existing_cover",
+              "nativeQueryRef": "existing_cover"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "insurance"
+                    }
+                  },
+                  "Property": "additional_cover_gap"
+                }
+              },
+              "queryRef": "insurance.additional_cover_gap",
+              "nativeQueryRef": "additional_cover_gap"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Needs-based life cover estimate'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

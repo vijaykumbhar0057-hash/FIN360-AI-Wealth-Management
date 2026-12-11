@@ -1,0 +1,2 @@
+# Native Power BI project
+Open FIN360_Module7_Wealth_Planning.pbip from the installed FIN360_PowerBI_Module7 folder. Refresh from local Module 7 CSVs. Save as FIN360_Module7_Final/FIN360_Module7_Wealth_Planning.pbix; export PDF. The native project uses the Module 6 PBIR/BIM template; structural checks are not Windows rendering tests. Decimal returns are formatted as percentages. All INR values are nominal unless explicitly stated. No actual financial advice.

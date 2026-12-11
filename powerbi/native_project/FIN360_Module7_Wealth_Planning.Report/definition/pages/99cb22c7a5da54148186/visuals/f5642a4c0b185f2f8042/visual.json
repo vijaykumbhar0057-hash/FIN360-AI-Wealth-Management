@@ -1,0 +1,179 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "f5642a4c0b185f2f8042",
+  "position": {
+    "x": 20.0,
+    "y": 12,
+    "z": 32000,
+    "width": 1228.0,
+    "height": 688,
+    "tabOrder": 32000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "funds"
+                    }
+                  },
+                  "Property": "fund"
+                }
+              },
+              "queryRef": "funds.fund",
+              "nativeQueryRef": "fund"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "funds"
+                    }
+                  },
+                  "Property": "plan"
+                }
+              },
+              "queryRef": "funds.plan",
+              "nativeQueryRef": "plan"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "funds"
+                    }
+                  },
+                  "Property": "years"
+                }
+              },
+              "queryRef": "funds.years",
+              "nativeQueryRef": "years"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "funds"
+                    }
+                  },
+                  "Property": "fund_return"
+                }
+              },
+              "queryRef": "funds.fund_return",
+              "nativeQueryRef": "fund_return"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "funds"
+                    }
+                  },
+                  "Property": "benchmark_return"
+                }
+              },
+              "queryRef": "funds.benchmark_return",
+              "nativeQueryRef": "benchmark_return"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "funds"
+                    }
+                  },
+                  "Property": "tracking_difference"
+                }
+              },
+              "queryRef": "funds.tracking_difference",
+              "nativeQueryRef": "tracking_difference"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "funds"
+                    }
+                  },
+                  "Property": "ter"
+                }
+              },
+              "queryRef": "funds.ter",
+              "nativeQueryRef": "ter"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "funds"
+                    }
+                  },
+                  "Property": "nav"
+                }
+              },
+              "queryRef": "funds.nav",
+              "nativeQueryRef": "nav"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "funds"
+                    }
+                  },
+                  "Property": "aum_cr"
+                }
+              },
+              "queryRef": "funds.aum_cr",
+              "nativeQueryRef": "aum_cr"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Published fund observations; returns and TER as percentages'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

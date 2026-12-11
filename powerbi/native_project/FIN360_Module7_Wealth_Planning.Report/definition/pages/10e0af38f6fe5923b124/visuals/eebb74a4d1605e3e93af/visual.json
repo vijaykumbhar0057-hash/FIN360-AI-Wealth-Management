@@ -1,0 +1,116 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "eebb74a4d1605e3e93af",
+  "position": {
+    "x": 640.0,
+    "y": 125,
+    "z": 30000,
+    "width": 608.0,
+    "height": 325,
+    "tabOrder": 30000
+  },
+  "visual": {
+    "visualType": "clusteredColumnChart",
+    "query": {
+      "queryState": {
+        "Category": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "rebalance"
+                    }
+                  },
+                  "Property": "asset"
+                }
+              },
+              "queryRef": "rebalance.asset",
+              "nativeQueryRef": "asset"
+            }
+          ]
+        },
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "rebalance"
+                    }
+                  },
+                  "Property": "M7 Before rebalance"
+                }
+              },
+              "queryRef": "rebalance.M7 Before rebalance",
+              "nativeQueryRef": "M7 Before rebalance"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "rebalance"
+                    }
+                  },
+                  "Property": "M7 After rebalance"
+                }
+              },
+              "queryRef": "rebalance.M7 After rebalance",
+              "nativeQueryRef": "M7 After rebalance"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "rebalance"
+                  }
+                },
+                "Property": "asset"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Rebalancing after assumed shocks | INR'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.0.0/schema.json",
+  "name": "8429bff980ac5d708e79",
+  "position": {
+    "x": 20.0,
+    "y": 465,
+    "z": 39000,
+    "width": 608.0,
+    "height": 235,
+    "tabOrder": 39000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "simulation"
+                    }
+                  },
+                  "Property": "scenario"
+                }
+              },
+              "queryRef": "simulation.scenario",
+              "nativeQueryRef": "scenario"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "simulation"
+                    }
+                  },
+                  "Property": "p05"
+                }
+              },
+              "queryRef": "simulation.p05",
+              "nativeQueryRef": "p05"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "simulation"
+                    }
+                  },
+                  "Property": "median"
+                }
+              },
+              "queryRef": "simulation.median",
+              "nativeQueryRef": "median"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "simulation"
+                    }
+                  },
+                  "Property": "p95"
+                }
+              },
+              "queryRef": "simulation.p95",
+              "nativeQueryRef": "p95"
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "simulation"
+                    }
+                  },
+                  "Property": "success_rate"
+                }
+              },
+              "queryRef": "simulation.success_rate",
+              "nativeQueryRef": "success_rate"
+            }
+          ]
+        }
+      }
+    },
+    "visualContainerObjects": {
+      "title": [
+        {
+          "properties": {
+            "show": {
+              "expr": {
+                "Literal": {
+                  "Value": "true"
+                }
+              }
+            },
+            "text": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Terminal quantiles | INR'"
+                }
+              }
+            },
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "12D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
